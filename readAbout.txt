@@ -1,0 +1,4 @@
+Read about:
+
+1. blob() method when handling image data
+2. onChange and on Submit method
